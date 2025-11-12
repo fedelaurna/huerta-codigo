@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Huerta Inteligente 2025 🌱</title>
+
+  <!-- Vincular el archivo de estilos -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Huerta Inteligente 2025 🌿</h1>
+    <p>Monitoreo en tiempo real de temperatura y humedad</p>
+  </header>
+
+  <main>
+    <section id="contenedor">
+      <!-- Sensor del suelo -->
+      <div class="sensor" id="sensorSuelo">
+        <h2>🌾 Sensor de Suelo</h2>
+        <p id="tempSuelo">Temperatura: -- °C</p>
+        <p id="humSuelo">Humedad: -- %</p>
+      </div>
+
+      <!-- Sensor del aire -->
+      <div class="sensor" id="sensorAire">
+        <h2>🌤️ Sensor de Aire</h2>
+        <p id="tempAire">Temperatura: -- °C</p>
+        <p id="humAire">Humedad: -- %</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Proyecto individual de monitoreo – Estudiante: <strong>[Tu Nombre]</strong></p>
+  </footer>
+
+  <!-- Archivo de lógica y conexión a Firebase -->
+  <script type="module" src="a.js"></script>
+</body>
+</html>
